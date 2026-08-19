@@ -147,6 +147,13 @@ Planned improvements include:
 
 Swasthik H B
 
+Screenshot for refarence:
+<img width="832" height="767" alt="Screenshot 2026-08-19 125138" src="https://github.com/user-attachments/assets/992b6fcf-5742-406e-b1f2-2ada0a7e3395" />
+
+<img width="1872" height="917" alt="Screenshot 2026-08-19 125313" src="https://github.com/user-attachments/assets/599a1233-0d64-44d5-b23d-f571f4f2bab1" />
+
+
+
 Built as a practical Google Apps Script automation project.
 
 ---
